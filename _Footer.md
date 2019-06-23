@@ -1,6 +1,6 @@
-[Support](https://discord.gg/DceYQV4)
+[![Support](https://discord.gg/DceYQV4)
 
-[StarGazers](https://github.com/UnseenAcoustics/SageMusicBot/stargazers)
+[![StarGazers](https://github.com/UnseenAcoustics/SageMusicBot/stargazers)
 
 
 
